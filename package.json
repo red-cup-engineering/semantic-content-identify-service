@@ -42,7 +42,7 @@
     "@red-cup-engineering/canonicalize-semiotic-json-service": "workspace:*",
     "@red-cup-engineering/relation-model-notation": "workspace:*",
     "@red-cup-engineering/relation-model-notation-cbor-codec": "workspace:*",
-    "@red-cup-engineering/relation-model-notation-eval": "workspace:*",
+    "@red-cup-engineering/sen-runtime": "workspace:*",
     "@red-cup-engineering/relation-model-notation-json-codec": "workspace:*",
     "@red-cup-engineering/relation-model-notation-typing": "workspace:*",
     "@red-cup-engineering/semiotic-content-address-system": "0.1.9",

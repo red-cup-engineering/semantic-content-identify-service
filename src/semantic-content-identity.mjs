@@ -3,7 +3,7 @@ import { deepFreeze } from "@red-cup-engineering/signcell/values";
 const normalizedCarrierBytes = value => encodeCanonical(canonicalizeSemioticJson(value));
 const decodeNormalizedCarrier = bytes => canonicalizeSemioticJson(decodeCanonical(bytes));
 import { isDeepStrictEqual } from "node:util";
-import { normalize as normalizeRmn001 } from "@red-cup-engineering/relation-model-notation-eval";
+import { normalize as normalizeRmn001 } from "@red-cup-engineering/sen-runtime/semiotic-expression-notation/eval";
 import { jsonToTerm, termToJson } from "@red-cup-engineering/relation-model-notation-json-codec";
 import { checkTy, inferTy, isClosed } from "@red-cup-engineering/relation-model-notation-typing";
 
